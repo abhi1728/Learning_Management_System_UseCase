@@ -1,0 +1,17 @@
+package com.learning_management.entity;
+//getters and setters for assginemnt table
+public class Assignment {
+    private int assignmentId;
+    private String title;
+    private String description;
+
+    // Getters and setters
+    public int getAssignmentId() { return assignmentId; }
+    public void setAssignmentId(int assignmentId) { this.assignmentId = assignmentId; }
+
+    public String getTitle() { return title; }
+    public void setTitle(String title) { this.title = title; }
+
+    public String getDescription() { return description; }
+    public void setDescription(String description) { this.description = description; }
+}
